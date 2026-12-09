@@ -1,0 +1,8 @@
+streamlit>=1.36
+numpy
+pandas
+networkx
+plotly
+.venv/
+__pycache__/
+.idea/
