@@ -25,7 +25,7 @@ UNIVERSITY = "President University"
 GROUP_NAME = "Discrete Mathematics-Group 6"
 
 MEMBERS = [
-    {"name": "Aurelia Clarina Tungarang", "id": "021202600042", "contribution": "Developer", "photo": "aurelia.png"},
+    {"name": "Aurelia Clarina Tungarang", "id": "021202600042", "contribution": "Led the team, decided on the design, build the dashboard and GNN menu, testing, and deploying the code to Streamlit.", "photo": "aurelia.png"},
     {"name": "Khariry Abdullah", "id": "021202600048", "contribution": "Developer", "photo": "khariry.png"},
     {"name": "Muhammad Ardhi Ghoniyul Ilmi", "id": "021202600036", "contribution": "Developer", "photo": "ardhi.png"},
 ]
