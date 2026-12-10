@@ -25,9 +25,9 @@ UNIVERSITY = "President University"
 GROUP_NAME = "Discrete Mathematics-Group 6"
 
 MEMBERS = [
-    {"name": "Aurelia Clarina Tungarang", "id": "021202600042", "contribution": "Led the team, decided on the design, build the dashboard and GNN menu, testing, and deploying the code to Streamlit.", "photo": "aurelia.png"},
-    {"name": "Khariry Abdullah", "id": "021202600048", "contribution": "Developer", "photo": "khariry.png"},
-    {"name": "Muhammad Ardhi Ghoniyul Ilmi", "id": "021202600036", "contribution": "Developer", "photo": "ardhi.png"},
+    {"name": "Aurelia Clarina Tungarang", "id": "021202600042", "contribution": "Led the team, decided on the design, built the dashboard and GNN menu, testing the code, and deploying the code to Streamlit.", "photo": "aurelia.png"},
+    {"name": "Khariry Abdullah", "id": "021202600048", "contribution": "Built the Java City Route Finder menu", "photo": "khariry.png"},
+    {"name": "Muhammad Ardhi Ghoniyul Ilmi", "id": "021202600036", "contribution": "Built the Graph Matrix Application menu", "photo": "ardhi.png"},
 ]
 
 PAGES = ["Dashboard", "Graph Matrix Application", "Java City Route Finder", "Financial Network Simulator"]
